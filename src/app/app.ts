@@ -11,6 +11,17 @@ import { isPlatformBrowser, CommonModule } from '@angular/common';
 export class App implements AfterViewInit {
   constructor(@Inject(PLATFORM_ID) private platformId: Object) {}
 
+  menuOpen = false;
+
+toggleMenu() {
+  this.menuOpen = !this.menuOpen;
+}
+
+closeMenu() {
+  this.menuOpen = false;
+}
+
+
   // Signals for simple state (active section highlighting, modal toggles, etc.)
   activeSection = signal<string>('home');
   showResume = signal<boolean>(false);
