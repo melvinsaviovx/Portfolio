@@ -1,133 +1,411 @@
+<div class="portfolio-page">
+  <div class="bg-grid"></div>
 
-<!-- <nav class="topnav">
-  <a [class.active]="activeSection() === 'home'" href="#home">Home</a>
-  <a [class.active]="activeSection() === 'about'" href="#about">About</a>
-  <a [class.active]="activeSection() === 'skills'" href="#skills">Skills</a>
-  <a [class.active]="activeSection() === 'projects'" href="#projects">Projects</a>
-  <a [class.active]="activeSection() === 'exp'" href="#exp">Experience</a>
-  <a [class.active]="activeSection() === 'certs'" href="#certs">Certs</a>
-  <a [class.active]="activeSection() === 'contact'" href="#contact">Contact</a>
-</nav> -->
+  <header class="site-header">
+    <a href="#" class="brand" aria-label="Home">
+      <span class="brand-mark">MS</span>
+      <span class="brand-name">Melvin Savio</span>
+    </a>
 
-<nav class="topnav">
-  <div class="menu-toggle" (click)="toggleMenu()">
-    &#9776; <!-- hamburger icon -->
-  </div>
-  <div class="nav-links" [class.open]="menuOpen">
-    <a [class.active]="activeSection() === 'home'" href="#home" (click)="closeMenu()">Home</a>
-    <a [class.active]="activeSection() === 'about'" href="#about" (click)="closeMenu()">About</a>
-    <a [class.active]="activeSection() === 'skills'" href="#skills" (click)="closeMenu()">Skills</a>
-    <a [class.active]="activeSection() === 'projects'" href="#projects" (click)="closeMenu()">Projects</a>
-    <a [class.active]="activeSection() === 'exp'" href="#exp" (click)="closeMenu()">Experience</a>
-    <a [class.active]="activeSection() === 'certs'" href="#certs" (click)="closeMenu()">Certs</a>
-    <a [class.active]="activeSection() === 'contact'" href="#contact" (click)="closeMenu()">Contact</a>
-  </div>
-</nav>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
 
+    <a class="header-cta" href="mailto:yourmail@example.com">Hire Me</a>
+  </header>
 
+  <main>
+    <section class="hero section">
+      <div class="hero-content">
+        <div class="eyebrow">
+          <span class="pulse"></span>
+          Available for .NET Backend / Azure roles
+        </div>
 
-<section id="home" class="hero">
-  <div class="half left">
-    <div class="hero-content">
-      <h1>{{ name }}</h1>
-      <h2>{{ role }}</h2>
-      <p class="muted">{{ location }}</p>
-      <div class="cta">
-        <a href="#projects" class="btn ghost">View Projects</a>
-        <a href="#contact" class="btn ghost">Contact</a>
+        <h1>
+          Backend Developer building
+          <span>fast, scalable & cloud-ready</span>
+          .NET systems.
+        </h1>
+
+        <p class="hero-text">
+          I build production-grade APIs, database-driven platforms, Azure cloud integrations,
+          video streaming backends, and clean service architectures using ASP.NET Core, C#,
+          SQL, Azure Functions, App Service, Blob Storage, and modern frontend collaboration.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Backend Projects</a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+
+        <div class="hero-tags">
+          <span>ASP.NET Core</span>
+          <span>C#</span>
+          <span>Azure</span>
+          <span>REST APIs</span>
+          <span>SQL</span>
+          <span>Angular</span>
+        </div>
       </div>
-    </div>
-  </div>
-  <div class="half right">
-    <div class="hero-content">
-      <p class="lead">{{ summary }}</p>
-      <ul class="tagline">
-        <li>Angular • .NET • MSSQL</li>
-        <li>Azure • Python • Power BI</li>
-        <li>ML • DL • NLP</li>
-      </ul>
-    </div>
-  </div>
-</section>
 
-<section id="about" class="section">
-  <h3>About</h3>
-  <p>
-    I build production‑grade web apps and data products. Recent work spans SPA dashboards, Azure‑hosted APIs,
-    SQL data modeling, and ML services integrated into Angular and Power BI.
-  </p>
-</section>
+      <aside class="hero-card" aria-label="Developer summary card">
+        <div class="status-row">
+          <span class="status-left">
+            <span class="status-dot"></span>
+            Backend Systems Profile
+          </span>
+          <span class="status-pill">3+ Years</span>
+        </div>
 
-<section id="skills" class="section">
-  <h3>Skills</h3>
-  <div class="skills-grid">
-    <div class="skill-card" *ngFor="let group of skills">
-      <h4>{{ group.category }}</h4>
-      <div class="chips">
-        <span class="chip" *ngFor="let s of group.items">{{ s }}</span>
+        <div class="code-card">
+<pre><code>public class DeveloperProfile
+&#123;
+    public string Role = ".NET Backend Developer";
+    public string Cloud = "Azure";
+    public string Focus = "APIs, Scale, Performance";
+    public string Experience = "3+ Years";
+&#125;</code></pre>
+        </div>
+
+        <div class="mini-stats">
+          <div>
+            <strong>3+</strong>
+            <span>Years Experience</span>
+          </div>
+          <div>
+            <strong>20+</strong>
+            <span>APIs Built</span>
+          </div>
+          <div>
+            <strong>Azure</strong>
+            <span>Cloud Deployments</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="logo-strip" aria-label="Technology highlights">
+      <span>.NET</span>
+      <span>ASP.NET Core</span>
+      <span>Azure Functions</span>
+      <span>Azure Blob</span>
+      <span>MySQL</span>
+      <span>REST</span>
+      <span>CI/CD</span>
+    </section>
+
+    <section id="work" class="section split-section">
+      <div class="section-sticky-title">
+        <p class="section-kicker">What I do</p>
+        <h2>Backend engineering that proves business value.</h2>
       </div>
-    </div>
-  </div>
-</section>
 
-<section id="projects" class="section">
-  <h3>Projects (Selected)</h3>
-  <div class="projects-grid">
-    <article class="project" *ngFor="let p of projects" (click)="openModal(p)">
-      <header>
-        <h4>{{ p.title }}</h4>
-        <span class="when">{{ p.when }}</span>
-      </header>
-      <p class="desc">{{ p.description }}</p>
-      <div class="tags">
-        <span class="tag" *ngFor="let t of p.tags">{{ t }}</span>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-icon">01</span>
+          <h3>API Engineering</h3>
+          <p>
+            Design REST APIs with clean DTOs, validation, authentication, role-based access,
+            pagination, error handling, logging, and maintainable service layers.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon">02</span>
+          <h3>Azure Cloud Backend</h3>
+          <p>
+            Deploy and maintain services with Azure App Service, Azure Functions, Blob Storage,
+            environment configuration, and production-ready cloud workflows.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon">03</span>
+          <h3>Performance & Scale</h3>
+          <p>
+            Improve slow endpoints, split large APIs into smaller services, optimize SQL queries,
+            cache repeated data, and return partial data safely when one service fails.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon">04</span>
+          <h3>Full-stack Collaboration</h3>
+          <p>
+            Work closely with Angular, React, and Node teams to build clean API contracts,
+            reliable UI data flows, and predictable dashboard integrations.
+          </p>
+        </article>
       </div>
-      <p class="impact">Impact: {{ p.impact }}</p>
-      <div class="links" *ngIf="p.links">
-        <a *ngIf="p.links?.demo" [href]="p.links?.demo" target="_blank" rel="noreferrer">Live</a>
-        <a *ngIf="p.links?.repo" [href]="p.links?.repo" target="_blank" rel="noreferrer">Code</a>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-heading">
+        <p class="section-kicker">Technical stack</p>
+        <h2>Skills positioned for senior backend opportunities.</h2>
+        <p>
+          A hiring-focused skills section should show depth, not just a long keyword list.
+          This layout groups skills by backend responsibility.
+        </p>
       </div>
-    </article>
-  </div>
-</section>
 
-<section id="exp" class="section">
-  <h3>Experience</h3>
-  <ul class="exp">
-    <li *ngFor="let e of experience">
-      {{ e.title }}
-      <span class="exp-meta">{{ e.years }}</span>
-    </li>
-  </ul>
-</section>
+      <div class="skill-board">
+        <div class="skill-column">
+          <h3>Backend</h3>
+          <ul>
+            <li>C# / .NET</li>
+            <li>ASP.NET Core Web API</li>
+            <li>Entity Framework / ADO.NET</li>
+            <li>Authentication & Authorization</li>
+            <li>Background Jobs</li>
+            <li>Clean Architecture</li>
+          </ul>
+        </div>
 
-<section id="certs" class="section">
-  <h3>Certifications</h3>
-  <ul class="certs">
-    <li *ngFor="let c of certifications">{{ c }}</li>
-  </ul>
-</section>
+        <div class="skill-column">
+          <h3>Cloud & DevOps</h3>
+          <ul>
+            <li>Azure App Service</li>
+            <li>Azure Functions</li>
+            <li>Azure Blob Storage</li>
+            <li>CI/CD Basics</li>
+            <li>Environment Configuration</li>
+            <li>Logging & Monitoring</li>
+          </ul>
+        </div>
 
-<section id="contact" class="section">
-  <h3>Contact</h3>
-  <div class="contact">
-    <a [href]="'mailto:' + contacts.email">{{ contacts.email }}</a>
-    <a [href]="contacts.github" target="_blank" rel="noreferrer">GitHub</a>
-    <a [href]="contacts.linkedin" target="_blank" rel="noreferrer">LinkedIn</a>
-  </div>
-</section>
+        <div class="skill-column">
+          <h3>Database</h3>
+          <ul>
+            <li>MySQL Server</li>
+            <li>PostgreSQL Basics</li>
+            <li>Query Optimization</li>
+            <li>Indexes & Joins</li>
+            <li>Stored Procedures</li>
+            <li>Data Modeling</li>
+          </ul>
+        </div>
 
-<footer class="footer">
-  <p>© 2025 {{ name }} • All rights reserved.</p>
-</footer>
+        <div class="skill-column">
+          <h3>Frontend Collaboration</h3>
+          <ul>
+            <li>Angular</li>
+            <li>React Basics</li>
+            <li>API Integration</li>
+            <li>Responsive UI</li>
+            <li>State Handling</li>
+            <li>Debugging Browser Issues</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-<div class="modal" *ngIf="selectedProject">
-  <div class="modal-content">
-    <span class="close" (click)="closeModal()">&times;</span>
-    <h2>{{ selectedProject.title }}</h2>
-    <p *ngIf="selectedProject.Details"><strong>Details:</strong> {{ selectedProject.Details }}</p>
-    <!-- <div class="tags">
-      <span class="tag" *ngFor="let t of selectedProject.tags">{{ t }}</span>
-    </div> -->
-  </div>
+    <section id="projects" class="section">
+      <div class="section-heading">
+        <p class="section-kicker">Selected work</p>
+        <h2>Backend projects that look strong for high-paying roles.</h2>
+        <p>
+          Replace the demo links with your GitHub, live demo, Swagger page, or case-study document.
+          Keep each project focused on problem, architecture, and measurable result.
+        </p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card featured-project">
+          <div class="project-topline">
+            <span class="project-badge">Featured</span>
+            <span>ASP.NET Core · Azure · SQL</span>
+          </div>
+          <h3>Video Streaming Backend Platform</h3>
+          <p>
+            Built backend services for video upload, processing, storage, metadata,
+            playback access, and secure delivery using .NET APIs and Azure storage services.
+          </p>
+
+          <div class="architecture-flow">
+            <span>Client</span>
+            <span>API</span>
+            <span>Blob</span>
+            <span>DB</span>
+            <span>CDN</span>
+          </div>
+
+          <ul class="project-points">
+            <li>Designed upload and metadata APIs with validation and secure access.</li>
+            <li>Integrated Azure Blob Storage for media file handling.</li>
+            <li>Improved maintainability by separating storage, business, and controller logic.</li>
+          </ul>
+
+          <div class="project-links">
+            <a href="#">GitHub</a>
+            <a href="#">Case Study</a>
+            <a href="#">Swagger</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <span class="project-badge">Performance</span>
+            <span>.NET · Dashboard APIs</span>
+          </div>
+          <h3>Monolithic Dashboard API Split</h3>
+          <p>
+            Converted a slow all-in-one dashboard API into smaller independent endpoints
+            for counts, summaries, graphs, learning metrics, and partial-failure handling.
+          </p>
+          <ul class="project-points">
+            <li>Reduced frontend dependency on one heavy response.</li>
+            <li>Enabled concurrent API loading and better error visibility.</li>
+            <li>Improved service maintainability using grouped responsibilities.</li>
+          </ul>
+          <div class="project-links">
+            <a href="#">Read More</a>
+            <a href="#">API Docs</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <span class="project-badge">Cloud</span>
+            <span>Azure Functions · Blob</span>
+          </div>
+          <h3>Image Processing Service</h3>
+          <p>
+            Built a cloud image processing flow that creates optimized versions for
+            responsive delivery, stores generated files, and returns predictable URLs.
+          </p>
+          <ul class="project-points">
+            <li>Used serverless processing for scalable media workflows.</li>
+            <li>Generated responsive image sizes based on original dimensions.</li>
+            <li>Prepared storage-friendly output naming and metadata handling.</li>
+          </ul>
+          <div class="project-links">
+            <a href="#">GitHub</a>
+            <a href="#">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <span class="project-badge">Payments</span>
+            <span>IAP · Webhooks</span>
+          </div>
+          <h3>Subscription Webhook System</h3>
+          <p>
+            Implemented subscription lifecycle handling for mobile in-app purchases,
+            receipt validation, transaction updates, expiry tracking, and webhook security.
+          </p>
+          <ul class="project-points">
+            <li>Handled create, renew, expire, and status update flows.</li>
+            <li>Mapped transactions using original transaction/order references.</li>
+            <li>Added secure webhook authorization and validation checks.</li>
+          </ul>
+          <div class="project-links">
+            <a href="#">Architecture</a>
+            <a href="#">Source</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section system-section">
+      <div class="section-heading">
+        <p class="section-kicker">Architecture mindset</p>
+        <h2>I don’t just write APIs. I design backend systems.</h2>
+      </div>
+
+      <div class="system-grid">
+        <div class="system-card">
+          <h3>Clean API Contracts</h3>
+          <p>DTOs, validation, response consistency, status codes, and Swagger-friendly documentation.</p>
+        </div>
+        <div class="system-card">
+          <h3>Reliable Data Layer</h3>
+          <p>Repository/service separation, query optimization, indexing awareness, and migration discipline.</p>
+        </div>
+        <div class="system-card">
+          <h3>Cloud Deployment</h3>
+          <p>Azure App Service, Functions, Blob Storage, environment variables, and release-ready structure.</p>
+        </div>
+        <div class="system-card">
+          <h3>Observability</h3>
+          <p>Structured logs, meaningful errors, failed API identification, health checks, and monitoring basics.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section experience-section">
+      <div class="section-heading">
+        <p class="section-kicker">Experience</p>
+        <h2>Backend experience presented with outcomes.</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div>
+            <span class="timeline-date">2023 — Present</span>
+            <h3>.NET Backend Developer · Startup Environment</h3>
+            <p>
+              Built and maintained backend APIs, Azure deployments, video-related features,
+              database integrations, and frontend API support across Angular/React workflows.
+            </p>
+            <div class="timeline-tags">
+              <span>.NET</span>
+              <span>Azure</span>
+              <span>MySQL</span>
+              <span>Angular</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div>
+            <span class="timeline-date">Earlier Work</span>
+            <h3>Full-stack Support & API Integration</h3>
+            <p>
+              Supported frontend screens, API debugging, backend fixes, database updates,
+              and production issue resolution with a focus on practical delivery.
+            </p>
+            <div class="timeline-tags">
+              <span>REST</span>
+              <span>React</span>
+              <span>Node</span>
+              <span>PostgreSQL</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="contact-card">
+        <div>
+          <p class="section-kicker">Contact</p>
+          <h2>Need a backend developer who can ship real systems?</h2>
+          <p>
+            I’m open to .NET Backend Developer, Azure Developer, and Full-stack Backend-heavy roles.
+            Send me a message and I’ll respond with my resume, GitHub, and project details.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:yourmail@example.com">yourmail@example.com</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="btn btn-secondary" href="https://github.com/your-github" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Melvin Savio. Built with Angular, HTML & CSS.</p>
+    <a href="#">Back to top ↑</a>
+  </footer>
 </div>
