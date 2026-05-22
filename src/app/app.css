@@ -667,7 +667,6 @@ main,
   font-weight: 900;
 }
 
-/* Large tablets and small laptops */
 @media (max-width: 1100px) {
   .site-header {
     border-radius: 28px;
@@ -696,7 +695,6 @@ main,
   }
 }
 
-/* Tablets */
 @media (max-width: 820px) {
   .split-section,
   .contact-card {
@@ -732,7 +730,6 @@ main,
   }
 }
 
-/* Mobile */
 @media (max-width: 600px) {
   .portfolio-page {
     --page-padding: 14px;
@@ -828,7 +825,6 @@ main,
   }
 }
 
-/* Very small phones */
 @media (max-width: 380px) {
   .hero h1 {
     font-size: 2.35rem;
